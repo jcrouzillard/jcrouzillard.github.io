@@ -2,18 +2,18 @@
 nome: Ajuri
 ordem: 6
 slogan: Eu vim ajudar.
-resumo: O barco mais novo, ainda saindo do estaleiro. Um app de Mac para líderes que não são técnicos montarem equipes de ajudantes de IA só conversando, usando a assinatura de IA que já pagam.
-categoria: Agentes de IA · App de Mac
+resumo: O barco mais novo, ainda saindo do estaleiro. Um app de Mac e Windows para líderes que não são técnicos montarem equipes de ajudantes de IA só conversando, usando a assinatura de IA que já pagam.
+categoria: Agentes de IA · App de Mac e Windows
 cor: '#f59e6b'
 mascote: ../../assets/projects/ajuri/mascote.svg
 mascoteFala: 'Ajuri, em tupi: eu vim ajudar.'
 visibilidade: privado
 novo: true
-status: Nascendo · primeira versão no Mac
+status: Nascendo · Mac e Windows, em primeiros testes
 desde: out/2026
 metricas:
-  - { valor: '22', rotulo: 'pull requests na primeira semana' }
-  - { valor: '1', rotulo: 'app de Mac (.dmg)' }
+  - { valor: '30', rotulo: 'pull requests desde o primeiro dia' }
+  - { valor: '2', rotulo: 'sistemas: Mac e Windows' }
   - { valor: '0', rotulo: 'código para o líder escrever' }
 fluxo:
   - { titulo: 'Conversa com o Arandu', detalhe: 'O Início é uma conversa, não um formulário', humano: true }
@@ -29,9 +29,12 @@ principios:
 fases:
   - { nome: 'Marca, guia de desenho e protótipo navegável', status: feito }
   - { nome: 'MVP funcionando no Mac, com login do Google e Ocas no Drive', status: feito }
-  - { nome: 'Ajustes depois do primeiro uso', status: agora }
-  - { nome: 'O que vier dessa primeira travessia', status: depois }
-stack: [App de Mac (.dmg), Google OAuth, Google Drive, Claude Code]
+  - { nome: 'Instalador para Windows e botão Atualizar dentro do app', status: feito }
+  - { nome: 'Primeiros testes em Mac e Windows de verdade', status: agora }
+  - { nome: 'Soltar a IA: arquivos de qualquer tipo e pesquisa na web', status: depois }
+  - { nome: 'A Oca propõe melhorias e a pessoa delega', status: depois }
+  - { nome: 'E-mail e sistemas de chamados', status: depois }
+stack: [App de Mac (.dmg), Instalador Windows, Google OAuth, Google Drive, Claude Code, Codex]
 galeria: []
 ---
 
@@ -43,11 +46,19 @@ Equipes de agentes de IA ainda são coisa de quem programa. Um líder de time, d
 
 O Ajuri leva o que aprendi montando equipes de agentes nos outros barcos para quem nunca escreveu uma linha de código. O líder **conversa com o Arandu**, e dessa conversa nasce uma **Oca**: uma equipe de ajudantes, com sua carta, seu treino e seus moradores. O Início mostra a saúde de cada equipe, e toda semana há uma revisão para o líder ajustar o rumo.
 
+Cada morador da Oca só entra no trabalho quando o pedido tem a ver com ele, e a resposta diz quem fez o quê. O resultado chega como arquivo, com uma página bonita pronta para virar PDF.
+
 O nome vem do tupi, *"eu vim ajudar"*, e o vocabulário do app segue a mesma raiz.
 
 ## Decisões de engenharia
 
-- **App de Mac empacotado em .dmg**, para instalar como qualquer outro programa.
+- **App de Mac (.dmg) e instalador de Windows**, para instalar como qualquer outro programa. No Windows, o instalador faz tudo sozinho, sem pedir administrador.
+- **Botão Atualizar dentro do app**: ele procura versão nova sozinho, baixa, troca e reabre, sem tocar nas Ocas.
+- **Funciona com Claude Code ou Codex**, a IA que a pessoa já paga, rodando no computador dela. Se a conta da IA sai, o app leva a pessoa para entrar de novo sem abrir o Terminal.
 - **Entrar com o Google é obrigatório**, e as Ocas ficam guardadas no Drive da própria pessoa.
 - **Desenho antes do código**: guia de desenho, protótipos navegáveis, critérios invioláveis e fichas de cada tela vieram antes do MVP.
 - **Desenvolvido por agentes**, como os outros barcos: cada mudança entra por pull request.
+
+## Para onde vai
+
+O rumo está escrito em quatro fases, todas ainda no papel: primeiro soltar a IA para criar qualquer tipo de arquivo e pesquisar na web, depois a Oca propor melhorias por conta própria, depois ler e-mail e, por fim, sistemas de chamados. A regra não muda em nenhuma delas: a equipe faz sozinha o que é seguro e pergunta antes de enviar, apagar, publicar ou pagar.
