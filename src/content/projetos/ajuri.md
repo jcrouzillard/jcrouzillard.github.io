@@ -8,11 +8,12 @@ cor: '#f59e6b'
 mascote: ../../assets/projects/ajuri/mascote.svg
 mascoteFala: 'Ajuri, em tupi: eu vim ajudar.'
 visibilidade: privado
+site: https://github.com/BCrewLabs/ajuri-versoes
 novo: true
-status: Nascendo · Mac e Windows, em primeiros testes
+status: Nascendo · versão 0.1.0 para Mac e Windows
 desde: out/2026
 metricas:
-  - { valor: '30', rotulo: 'pull requests desde o primeiro dia' }
+  - { valor: '39', rotulo: 'pull requests desde o primeiro dia' }
   - { valor: '2', rotulo: 'sistemas: Mac e Windows' }
   - { valor: '0', rotulo: 'código para o líder escrever' }
 fluxo:
@@ -24,17 +25,16 @@ fluxo:
 principios:
   - Feito para quem não é técnico. Tudo começa numa conversa.
   - Usa a assinatura de IA que a pessoa já paga, sem conta nova para abrir.
-  - As Ocas moram no Google Drive da própria pessoa.
+  - As Ocas moram no Google Drive ou no OneDrive da própria pessoa.
   - Critérios invioláveis escritos antes das telas, e protótipo navegável antes do código.
 fases:
   - { nome: 'Marca, guia de desenho e protótipo navegável', status: feito }
   - { nome: 'MVP funcionando no Mac, com login do Google e Ocas no Drive', status: feito }
   - { nome: 'Instalador para Windows e botão Atualizar dentro do app', status: feito }
-  - { nome: 'Primeiros testes em Mac e Windows de verdade', status: agora }
-  - { nome: 'Soltar a IA: arquivos de qualquer tipo e pesquisa na web', status: depois }
-  - { nome: 'A Oca propõe melhorias e a pessoa delega', status: depois }
-  - { nome: 'E-mail e sistemas de chamados', status: depois }
-stack: [App de Mac (.dmg), Instalador Windows, Google OAuth, Google Drive, Claude Code, Codex]
+  - { nome: 'Versão 0.1.0 publicada, com página para baixar', status: feito }
+  - { nome: 'Todo o poder da IA, propostas, e-mail e chamados no código', status: feito }
+  - { nome: 'Provar tudo com IAs, contas e computadores de verdade', status: agora }
+stack: [App de Mac (.dmg), Instalador Windows, Google OAuth, Google Drive, Microsoft OneDrive, Claude Code, Codex, GitHub Actions]
 galeria: []
 ---
 
@@ -53,12 +53,14 @@ O nome vem do tupi, *"eu vim ajudar"*, e o vocabulário do app segue a mesma rai
 ## Decisões de engenharia
 
 - **App de Mac (.dmg) e instalador de Windows**, para instalar como qualquer outro programa. No Windows, o instalador faz tudo sozinho, sem pedir administrador.
-- **Botão Atualizar dentro do app**: ele procura versão nova sozinho, baixa, troca e reabre, sem tocar nas Ocas.
+- **Botão Atualizar dentro do app**: ele procura versão nova sozinho, baixa, troca e reabre, sem tocar nas Ocas. Cada versão sai com um botão no GitHub Actions, que monta o "o que mudou" a partir dos PRs.
 - **Funciona com Claude Code ou Codex**, a IA que a pessoa já paga, rodando no computador dela. Se a conta da IA sai, o app leva a pessoa para entrar de novo sem abrir o Terminal.
-- **Entrar com o Google é obrigatório**, e as Ocas ficam guardadas no Drive da própria pessoa.
+- **Entrar com a conta que a pessoa já usa**, Google ou Microsoft, e as Ocas ficam guardadas no Drive ou no OneDrive dela. Na primeira vez, um assistente de três passos resolve conta e IA, sem arquivo de configuração à vista.
 - **Desenho antes do código**: guia de desenho, protótipos navegáveis, critérios invioláveis e fichas de cada tela vieram antes do MVP.
 - **Desenvolvido por agentes**, como os outros barcos: cada mudança entra por pull request.
 
 ## Para onde vai
 
-O rumo está escrito em quatro fases, todas ainda no papel: primeiro soltar a IA para criar qualquer tipo de arquivo e pesquisar na web, depois a Oca propor melhorias por conta própria, depois ler e-mail e, por fim, sistemas de chamados. A regra não muda em nenhuma delas: a equipe faz sozinha o que é seguro e pergunta antes de enviar, apagar, publicar ou pagar.
+O Ajuri quer usar **todo o poder** da IA que a pessoa já paga: criar imagens, PDF, Word e Excel de verdade, pesquisar na web, ler e-mail e sistemas de chamados. Também quer propor rotinas para o que se repete, com um morador responsável, e trazer ideias de melhoria pela Tainá, a moradora das ideias. Essas quatro fases já estão no código, testadas com uma IA e contas de teste. Agora falta provar cada uma com o Claude, o Codex e as contas de verdade.
+
+A regra não muda: a equipe faz sozinha o que é seguro e pergunta antes de enviar, apagar, publicar ou pagar.
